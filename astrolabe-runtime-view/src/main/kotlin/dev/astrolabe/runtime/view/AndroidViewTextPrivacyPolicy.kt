@@ -2,7 +2,7 @@
 //  AndroidViewTextPrivacyPolicy.kt
 //  astrolabe-runtime-android
 //
-//  Created by 轩辕十四 on 2026/8/24.
+//  Created by regulusleow on 2026/8/24.
 //
 
 package dev.astrolabe.runtime.view

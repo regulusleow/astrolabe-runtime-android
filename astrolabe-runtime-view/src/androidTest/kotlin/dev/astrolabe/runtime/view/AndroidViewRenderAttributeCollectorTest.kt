@@ -2,7 +2,7 @@
 //  AndroidViewRenderAttributeCollectorTest.kt
 //  astrolabe-runtime-android
 //
-//  Created by 轩辕十四 on 2026/8/24.
+//  Created by regulusleow on 2026/8/24.
 //
 
 package dev.astrolabe.runtime.view
@@ -602,7 +602,7 @@ class AndroidViewRenderAttributeCollectorTest {
                 prefix: String,
                 density: Double,
                 drawableState: IntArray
-            ): AndroidDrawableProjection = error("测试投影器异常")
+            ): AndroidDrawableProjection = error("Test projector failure")
         }
 
         val attributes = AndroidDrawableAttributeProjectorRegistry(
