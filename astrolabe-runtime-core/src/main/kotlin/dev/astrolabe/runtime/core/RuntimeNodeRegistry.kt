@@ -2,7 +2,7 @@
 //  RuntimeNodeRegistry.kt
 //  astrolabe-runtime-android
 //
-//  Created by regulusleow on 2026/7/20.
+//  Created by 轩辕十四 on 2026/7/20.
 //
 
 package dev.astrolabe.runtime.core
